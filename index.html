@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#2b1118">
+  <title>VELLARÉ | Luxury In Every Spray</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600;700&family=Manrope:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <!-- Cinematic 3D opening -->
+  <section class="intro" id="intro" aria-label="VELLARÉ opening animation">
+    <div class="intro-glow"></div>
+    <div class="intro-topline">THE ART OF FINE FRAGRANCE</div>
+    <div class="intro-scene">
+      <div class="orbit orbit-one"></div>
+      <div class="orbit orbit-two"></div>
+      <div class="intro-product">
+        <img src="assets/royale.jpg" alt="VELLARÉ Royale perfume bottle and luxury packaging">
+      </div>
+      <span class="spark spark-one">✦</span><span class="spark spark-two">✧</span>
+    </div>
+    <div class="intro-copy">
+      <div class="intro-brand">VELLARÉ</div>
+      <p>Luxury in every spray.</p>
+      <button class="enter-btn" id="enterSite">DISCOVER THE COLLECTION <span>→</span></button>
+    </div>
+    <button class="skip-intro" id="skipIntro" type="button">SKIP INTRO</button>
+    <div class="intro-progress"><span></span></div>
+  </section>
+
+  <div class="site-content" id="siteContent">
+    <div class="top-bar">FREE WORLDWIDE SHIPPING <i>•</i> COD AVAILABLE <i>•</i> 100% AUTHENTIC</div>
+    <header>
+      <a class="logo" href="#">VELLARÉ</a>
+      <div class="tag">PARIS • INDIA • LUXURY IN EVERY SPRAY</div>
+      <nav><a href="#">HOME</a><a href="#shop">COLLECTION</a><a href="#story">MAISON</a><a href="#order">CONTACT</a></nav>
+    </header>
+
+    <section class="hero">
+      <div class="hero-left">
+        <span class="badge">✦ NEW MAISON COLLECTION 2026 ✦</span>
+        <h1>Luxury In<br><span>Every Spray.</span></h1>
+        <p>Not just a perfume. A signature. Aapki pehchan jo hawa me reh jaye, aapke jaane ke baad bhi.</p>
+        <div class="hero-btns"><a href="#shop" class="btn-dark">Explore Collection <span>→</span></a></div>
+        <div class="hero-stats"><b>100+</b> Happy Clients &nbsp; | &nbsp; <b>4.9★</b> Rating &nbsp; | &nbsp; <b>50ml</b> EDP 25%</div>
+      </div>
+      <div class="hero-right">
+        <div class="hero-image-frame"><img src="assets/royale.jpg" alt="VELLARÉ Royale luxury perfume"></div>
+        <div class="hero-card">VELLARÉ ROYALE<br><b>₹1599</b> &nbsp; <s>₹2999</s></div>
+      </div>
+    </section>
+
+    <section class="marquee"><span>VELLARÉ ROYALE • VELLARÉ VELVET CRUSH • VELLARÉ AURA • LUXURY IN EVERY SPRAY •&nbsp;</span><span>VELLARÉ ROYALE • VELLARÉ VELVET CRUSH • VELLARÉ AURA • LUXURY IN EVERY SPRAY •&nbsp;</span></section>
+
+    <section id="shop" class="products">
+      <article class="card">
+        <div class="card-tag">BESTSELLER</div><h3>VELLARÉ ROYALE</h3>
+        <div class="price">₹1599 <s>₹2999</s></div>
+        <p class="notes">Amber • Oud • Floral | Royal, Powerful, 12H Lasting</p>
+        <div class="stage bag" id="stage-royale" onclick="openNext('royale')"><img src="assets/royale.jpg" alt="Royale perfume packaging"></div>
+        <div class="hint" id="hint-royale">Tap Bag To Open →</div>
+        <button class="buy" onclick="buyNow('VELLARE ROYALE - Rs 1599')">ADD TO BAG - ₹1599</button>
+        <button class="reset" onclick="resetCard('royale')">↺ Replay Unboxing</button>
+      </article>
+      <article class="card">
+        <div class="card-tag">MOST LOVED</div><h3>VELLARÉ<br> Velvet Crush</h3>
+        <div class="price">₹1399 <s>₹2599</s></div>
+        <p class="notes">Rose • Vanilla • Soft Musk | Sweet, Romantic, Classy</p>
+        <div class="stage bag" id="stage-velvet" onclick="openNext('velvet')"><img src="assets/velvet.webp" alt="Velvet Crush perfume"></div>
+        <div class="hint" id="hint-velvet">Tap Bag To Open →</div>
+        <button class="buy" onclick="buyNow('VELLARE Velvet Crush - Rs 1399')">ADD TO BAG - ₹1399</button>
+        <button class="reset" onclick="resetCard('velvet')">↺ Replay Unboxing</button>
+      </article>
+      <article class="card">
+        <div class="card-tag">NEW LAUNCH</div><h3>VELLARÉ<br> AURA</h3>
+        <div class="price">₹1199 <s>₹2199</s></div>
+        <p class="notes">Jasmine • Lemon • Fresh Musk | Bold, Daily, Fresh</p>
+        <div class="stage bag" id="stage-aura" onclick="openNext('aura')"><img src="assets/aura.jpg" alt="VELLARÉ Aura perfume"></div>
+        <div class="hint" id="hint-aura">Tap Bag To Open →</div>
+        <button class="buy" onclick="buyNow('VELLARE AURA - Rs 1199')">ADD TO BAG - ₹1199</button>
+        <button class="reset" onclick="resetCard('aura')">↺ Replay Unboxing</button>
+      </article>
+    </section>
+
+    <section id="story" class="story">
+      <span class="eyebrow">OUR PROMISE</span><h2>The Maison Of VELLARÉ</h2>
+      <p>Every bottle contains 25% pure essence. Every box is carefully hand-checked. Every bag reflects premium quality. This is not just a perfume; it's your signature of luxury.</p>
+      <div class="story-grid"><div><b>25% Essence</b><br>Twice as Much as Ordinary Perfumes.</div><div><b>12H Lasting</b><br>Morning To Night</div><div><b>Premium Box</b><br>Gift-ready packaging</div></div>
+    </section>
+
+    <section id="order" class="order">
+      <span class="eyebrow">A PERSONAL SIGNATURE</span><h2>Order Your Luxury</h2>
+      <input id="cname" placeholder="Your Name" autocomplete="name">
+      <input id="cphone" placeholder="Your Mobile Number" inputmode="tel" autocomplete="tel">
+      <p>COD Available • Free Shipping Above ₹2000</p>
+    </section>
+    <footer>TM 2026 VELLARÉ • Crafted With Luxury In India • Instagram: @vellare_perfume</footer>
+  </div>
+  <script src="script.js"></script>
+</body>
+</html>
